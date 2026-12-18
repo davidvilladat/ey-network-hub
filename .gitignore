@@ -34,3 +34,6 @@ chrome_profiles/
 output/otp_report_*
 output/otp_latest.json
 output/scraper_status.json
+
+# Wrangler local state
+.wrangler/

@@ -1,0 +1,11 @@
+// Static site served by the ey-network-hub Worker (Workers Builds runs `npx wrangler deploy`).
+// Added 2026-12-18: without this file the wrangler auto-config uploaded the repo root as static
+// assets, .git included; the Pages middleware in functions/ never runs on a Worker.
+// What is NOT served is listed in .assetsignore.
+{
+  "name": "ey-network-hub",
+  "compatibility_date": "2026-09-01",
+  "assets": {
+    "directory": "."
+  }
+}
